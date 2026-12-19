@@ -122,7 +122,7 @@ Four projects. Four different problem spaces. Open a card for the project brief,
       <p><strong>Data-Driven Sustainable Fertilizer Optimization Using IoT</strong></p>
       <p>An agricultural sensing project combining NPK, pH, temperature and soil-moisture readings with remote monitoring and a decision-support workflow.</p>
       <p><sub>Arduino · ESP8266 · AWS IoT · Sensor Integration</sub></p>
-      <p><a href="https://doi.org/10.56726/IRJMETS73703"><strong>READ RELATED RESEARCH ↗</strong></a></p>
+      <p><a href="https://www.irjmets.com/uploadedfiles/paper/issue_4_april_2025/73703/final/fin_irjmets1745500074.pdf"><strong>READ RELATED RESEARCH ↗</strong></a></p>
     </td>
   </tr>
 </table>
@@ -258,7 +258,7 @@ This project explores how field measurements can support more informed fertilize
 
 I co-authored **“Data Driven Sustainable Fertilizer Optimization Software for Enhanced Agriculture Yield”**, published in *International Research Journal of Modernization in Engineering Technology and Science (IRJMETS)*, Volume 7, Issue 4, April 2025.
 
-<a href="https://doi.org/10.56726/IRJMETS73703"><strong>Read the published research paper ↗</strong></a>
+<a href="https://www.irjmets.com/uploadedfiles/paper/issue_4_april_2025/73703/final/fin_irjmets1745500074.pdf"><strong>Read the published research paper ↗</strong></a>
 
 </details>
 
@@ -276,12 +276,26 @@ I co-authored **“Data Driven Sustainable Fertilizer Optimization Software for 
 
 I have also participated in Adobe University Hackathon, Bharatiya Antariksh Hackathon, Project Viksit Bharat, the DYP internal Smart India Hackathon and India Runs on Voice. I keep participation records separate from prizes and rankings.
 
+## Additional competition work
+
+<details>
+<summary><strong>HackCache '26 — SAHELI</strong> · 4th place with Team Xspark</summary>
+
+SAHELI — *Your Private Menstrual Health & Wellness Companion* — placed **4th in the HackCache '26 final leaderboard**. The result is listed by the event organiser, CachedInfo, under Team Xspark.
+
+I'm keeping this as a competition milestone rather than adding the project to my four-project core showcase. This profile is intended to highlight my main engineering portfolio while acknowledging collaborative builds and competition outcomes.
+
+[View the official HackCache results](https://cachedinfo.in/hackcache/leaderboard)
+
+</details>
+
+
 ## Research
 
 **Data Driven Sustainable Fertilizer Optimization Software for Enhanced Agriculture Yield**  
 Co-author · *International Research Journal of Modernization in Engineering Technology and Science (IRJMETS)* · Volume 7, Issue 4 · April 2025
 
-[Read the paper via DOI: 10.56726/IRJMETS73703](https://doi.org/10.56726/IRJMETS73703)
+[Read the paper via DOI: 10.56726/IRJMETS73703](https://www.irjmets.com/uploadedfiles/paper/issue_4_april_2025/73703/final/fin_irjmets1745500074.pdf)
 
 ---
 
