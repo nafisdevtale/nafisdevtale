@@ -273,6 +273,7 @@ I co-authored **“Data Driven Sustainable Fertilizer Optimization Software for 
 | **2026** | SEGUE 3.0 · THE DISRUPTORS | Second Prize; certificates also record Front Runners category and Milestone Award |
 | **2026** | Tech Horizon 2.0 · THE DISRUPTORS | Domain Excellence Award |
 | **29 Nov 2026** | Out of Bounds · Team Xspark | 9th Position in Game Development Hackathon |
+| **HackCache '26** | SAHELI · Team Xspark | **4th Place** in the final leaderboard |
 
 I have also participated in Adobe University Hackathon, Bharatiya Antariksh Hackathon, Project Viksit Bharat, the DYP internal Smart India Hackathon and India Runs on Voice. I keep participation records separate from prizes and rankings.
 
