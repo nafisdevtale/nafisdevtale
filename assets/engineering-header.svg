@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Nafis Devtale — Engineering and Intelligent Systems</title>
+  <desc id="desc">A dark technical banner with circuit traces, control-system motifs, and the message engineering physical systems and building intelligent software.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.58" stop-color="#101e32"/>
+      <stop offset="1" stop-color="#142b3b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#45d6c5"/>
+      <stop offset="1" stop-color="#70a7ff"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8da8c5" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <path d="M0 272H260l28-28h118l28-28h130" fill="none" stroke="#45d6c5" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M835 0v54h88l26 26h251M914 340v-56h94l28-28h164" fill="none" stroke="#70a7ff" stroke-opacity=".48" stroke-width="2"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".8">
+    <path d="M870 135h80l22-22h88"/>
+    <path d="M870 158h52l20 20h110"/>
+    <path d="M870 181h95l18 18h80"/>
+    <circle cx="870" cy="135" r="5" fill="#45d6c5"/>
+    <circle cx="870" cy="158" r="5" fill="#45d6c5"/>
+    <circle cx="870" cy="181" r="5" fill="#45d6c5"/>
+    <circle cx="1060" cy="113" r="5" fill="#70a7ff"/>
+    <circle cx="1052" cy="178" r="5" fill="#70a7ff"/>
+    <circle cx="1063" cy="199" r="5" fill="#70a7ff"/>
+  </g>
+  <g transform="translate(890 218)" opacity=".76">
+    <rect x="0" y="0" width="238" height="76" rx="12" fill="#0a1726" stroke="#5aaeb9" stroke-opacity=".7"/>
+    <path d="M22 17h24v18H22zM58 17h24v18H58zM94 17h24v18H94z" fill="#193b4d" stroke="#45d6c5"/>
+    <path d="M34 35v19h72V35M70 35v19M106 35v19" stroke="#45d6c5" fill="none" stroke-width="1.4"/>
+    <text x="130" y="31" fill="#d5e8f2" font-family="monospace" font-size="11">SENSE</text>
+    <text x="130" y="47" fill="#d5e8f2" font-family="monospace" font-size="11">CONTROL</text>
+    <text x="130" y="63" fill="#d5e8f2" font-family="monospace" font-size="11">INTELLIGENCE</text>
+  </g>
+  <text x="76" y="113" fill="#8ce5dc" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">ENGINEERING • AUTOMATION • INTELLIGENT SYSTEMS</text>
+  <text x="72" y="190" fill="#f3f7fb" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">NAFIS DEVTale</text>
+  <path d="M78 214h515" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="78" y="258" fill="#d5e2ef" font-family="Arial, Helvetica, sans-serif" font-size="24">Engineering physical systems.</text>
+  <text x="78" y="292" fill="#d5e2ef" font-family="Arial, Helvetica, sans-serif" font-size="24">Building intelligent software.</text>
+  <text x="1120" y="316" text-anchor="end" fill="#83a0b9" font-family="monospace" font-size="11" letter-spacing="2">INSTRUMENTATION &amp; CONTROL</text>
+</svg>
