@@ -16,7 +16,7 @@
 <rect x="58" y="57" width="112" height="112" rx="20" fill="#19162d" stroke="#a98bea" stroke-opacity=".65"/>
 <path d="M82 143V83L144 145V83" fill="none" stroke="url(#cyan)" stroke-width="6" stroke-linecap="square"/><path d="M147 83H157V145H147" fill="none" stroke="#efeaff" stroke-width="3"/>
 <text x="204" y="80" fill="#8ee5d7" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">INSTRUMENTATION &amp; CONTROL ENGINEERING</text>
-<text x="200" y="143" fill="#f7f4ff" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.6">NAFIS DEVTale</text>
+<text x="200" y="143" fill="#f7f4ff" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.6">NAFIS DEVTALE</text>
 <text x="204" y="180" fill="#d6c9f5" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="3">ENGINEER · BUILDER · SYSTEMS THINKER</text>
 <rect x="204" y="207" width="105" height="4" rx="2" fill="url(#cyan)"/>
 <text x="204" y="248" fill="#f0edf9" font-family="Arial,Helvetica,sans-serif" font-size="20">Hardware to software. Signals to systems.</text>
