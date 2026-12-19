@@ -295,7 +295,7 @@ I'm keeping this as a competition milestone rather than adding the project to my
 **Data Driven Sustainable Fertilizer Optimization Software for Enhanced Agriculture Yield**  
 Co-author · *International Research Journal of Modernization in Engineering Technology and Science (IRJMETS)* · Volume 7, Issue 4 · April 2025
 
-[Read the paper via DOI: 10.56726/IRJMETS73703](https://www.irjmets.com/uploadedfiles/paper/issue_4_april_2025/73703/final/fin_irjmets1745500074.pdf)
+[Read the paper — journal-hosted PDF](https://www.irjmets.com/uploadedfiles/paper/issue_4_april_2025/73703/final/fin_irjmets1745500074.pdf)
 
 ---
 
