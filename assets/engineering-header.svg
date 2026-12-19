@@ -1,167 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
-  <title id="title">Nafis Devtale — Engineer, Builder, Problem Solver</title>
-  <desc id="desc">A cinematic engineering portfolio banner: a mountain sunrise and engineer silhouette meet four dark technical panels representing robotics, embedded systems, applied AI and instrumentation.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111c"/>
-      <stop offset=".48" stop-color="#0d2233"/>
-      <stop offset="1" stop-color="#030a12"/>
-    </linearGradient>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#17364d"/>
-      <stop offset=".55" stop-color="#38566a"/>
-      <stop offset="1" stop-color="#e28d5d"/>
-    </linearGradient>
-    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffe2ae"/>
-      <stop offset="1" stop-color="#ed9a66"/>
-    </linearGradient>
-    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#51d5c2"/>
-      <stop offset="1" stop-color="#76b8ed"/>
-    </linearGradient>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#102a3c"/>
-      <stop offset="1" stop-color="#071521"/>
-    </linearGradient>
-    <pattern id="fineGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#9db8c9" stroke-opacity=".055"/>
-    </pattern>
-    <clipPath id="sceneClip">
-      <path d="M0 0H1110L930 444H0Z"/>
-    </clipPath>
-  </defs>
-
-  <rect width="1600" height="560" rx="22" fill="url(#background)"/>
-  <rect width="1600" height="560" rx="22" fill="url(#fineGrid)"/>
-
-  <!-- Atmospheric mountain scene -->
-  <g clip-path="url(#sceneClip)">
-    <rect x="0" y="0" width="1110" height="444" fill="url(#sky)"/>
-    <circle cx="790" cy="205" r="76" fill="url(#sun)" opacity=".95"/>
-    <circle cx="790" cy="205" r="112" fill="#f0b17f" opacity=".10"/>
-    <path d="M0 270L105 212L190 258L302 166L393 245L506 140L614 245L714 172L825 266L925 185L1030 272L1110 210V444H0Z" fill="#182f45"/>
-    <path d="M0 310L142 235L225 290L364 184L454 282L566 165L674 286L786 201L886 294L1004 220L1110 294V444H0Z" fill="#102638"/>
-    <path d="M270 260L364 184L410 230L365 217L340 236L318 222Z" fill="#b3c5c9" opacity=".34"/>
-    <path d="M473 235L566 165L618 222L572 201L549 215L531 197Z" fill="#d4d6c9" opacity=".48"/>
-    <path d="M708 257L786 201L839 249L792 231L775 242L760 226Z" fill="#c6d0cb" opacity=".32"/>
-    <path d="M0 330L150 283L270 321L390 262L510 333L655 265L770 333L930 264L1110 329V444H0Z" fill="#0a1b2a"/>
-    <path d="M0 360L168 310L315 366L465 304L625 376L795 308L947 371L1110 317V444H0Z" fill="#081522"/>
-    <path d="M0 390Q250 350 455 397T920 390L1110 366V444H0Z" fill="#050d17"/>
-
-    <!-- Figure observing the scene -->
-    <g transform="translate(838 240)">
-      <ellipse cx="37" cy="185" rx="88" ry="14" fill="#02070c" opacity=".55"/>
-      <circle cx="34" cy="23" r="18" fill="#07111a"/>
-      <path d="M18 43Q33 32 52 45L67 111L58 149L13 149L4 103Z" fill="#07111a"/>
-      <path d="M12 57L-6 102L6 132L19 123L15 96L30 67Z" fill="#091723"/>
-      <path d="M55 57L78 92L69 126L54 122L61 96L43 73Z" fill="#091723"/>
-      <path d="M17 145L15 184L31 184L40 151L49 184L66 184L57 142Z" fill="#030a11"/>
-      <rect x="21" y="57" width="28" height="57" rx="8" fill="#142a3b" stroke="#54738a" stroke-opacity=".5"/>
-      <path d="M34 67V106" stroke="#5da7b3" stroke-opacity=".5" stroke-width="2"/>
-    </g>
-
-    <!-- Foreground trace details -->
-    <g fill="none" stroke="#5dd0c2" stroke-opacity=".32" stroke-width="1.7">
-      <path d="M30 80H168L190 102H254"/>
-      <path d="M0 118H92L117 143H204L225 164H278"/>
-      <path d="M0 390H144L170 365H238"/>
-      <path d="M690 420H750L772 398H822"/>
-    </g>
-  </g>
-
-  <!-- Identity area -->
-  <g>
-    <rect x="58" y="54" width="104" height="104" rx="18" fill="#071622" fill-opacity=".82" stroke="#8cb9c9" stroke-opacity=".45"/>
-    <path d="M80 128V82L138 130V82" fill="none" stroke="url(#teal)" stroke-width="5.5" stroke-linecap="square"/>
-    <path d="M141 82H153V130H141" fill="none" stroke="#e3eef3" stroke-opacity=".9" stroke-width="3"/>
-    <text x="190" y="78" fill="#81d8cc" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3.8">INSTRUMENTATION · CONTROL · ENGINEERING</text>
-    <text x="186" y="137" fill="#f5f8fb" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1.4">NAFIS DEVTALE</text>
-    <text x="190" y="177" fill="#d5e4ec" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3.2">ENGINEER  /  BUILDER  /  PROBLEM SOLVER</text>
-    <rect x="190" y="203" width="112" height="4" rx="2" fill="url(#teal)"/>
-    <text x="190" y="245" fill="#e5edf2" font-family="Arial, Helvetica, sans-serif" font-size="20">I build, integrate and test systems that connect</text>
-    <text x="190" y="275" fill="#e5edf2" font-family="Arial, Helvetica, sans-serif" font-size="20">the physical world with intelligent software.</text>
-    <text x="190" y="318" fill="#9db6c5" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.2">B.TECH · INSTRUMENTATION &amp; CONTROL ENGINEERING</text>
-  </g>
-
-  <!-- Technical discipline panels -->
-  <g>
-    <path d="M1110 0H1234L1050 444H930Z" fill="#071522" stroke="#49697b" stroke-opacity=".6"/>
-    <path d="M1234 0H1354L1170 444H1050Z" fill="url(#panel)" stroke="#49697b" stroke-opacity=".6"/>
-    <path d="M1354 0H1475L1290 444H1170Z" fill="#081927" stroke="#49697b" stroke-opacity=".6"/>
-    <path d="M1475 0H1600V444H1290Z" fill="url(#panel)" stroke="#49697b" stroke-opacity=".6"/>
-
-    <!-- Robotics arm -->
-    <g transform="translate(1104 140)" stroke="#8cc4d5" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M18 165L37 120L72 95L90 48L119 33"/>
-      <path d="M37 120L9 95L27 62"/>
-      <circle cx="37" cy="120" r="12" fill="#17384a"/>
-      <circle cx="72" cy="95" r="10" fill="#17384a"/>
-      <circle cx="90" cy="48" r="9" fill="#17384a"/>
-      <path d="M119 33L137 18M119 33L138 48" stroke="#55d5c4" stroke-width="4"/>
-      <path d="M0 166H72" stroke="#55d5c4" stroke-width="3"/>
-    </g>
-    <g fill="#d9e8ef" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-      <text x="1101" y="368" font-size="13" font-weight="700" letter-spacing="1.5">AUTOMATION</text>
-      <text x="1101" y="389" font-size="13" letter-spacing="1.5">&amp; ROBOTICS</text>
-    </g>
-
-    <!-- Embedded chip -->
-    <g transform="translate(1200 140)">
-      <rect x="18" y="24" width="92" height="92" rx="10" fill="#0e3143" stroke="#61d7ca" stroke-width="2"/>
-      <rect x="39" y="45" width="50" height="50" rx="5" fill="#071522" stroke="#8bcbd8" stroke-width="2"/>
-      <path d="M48 61H80M48 77H80M61 51V89M8 42H18M8 62H18M8 82H18M110 42H120M110 62H120M110 82H120M38 14V24M58 14V24M78 14V24M98 14V24M38 116V126M58 116V126M78 116V126M98 116V126" stroke="#65d7cb" stroke-width="3"/>
-      <circle cx="64" cy="70" r="6" fill="#65d7cb"/>
-    </g>
-    <g fill="#d9e8ef" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-      <text x="1201" y="368" font-size="13" font-weight="700" letter-spacing="1.5">EMBEDDED</text>
-      <text x="1201" y="389" font-size="13" letter-spacing="1.5">SYSTEMS &amp; IoT</text>
-    </g>
-
-    <!-- AI / data display -->
-    <g transform="translate(1322 145)">
-      <rect x="0" y="0" width="114" height="124" rx="8" fill="#06111d" stroke="#568da8" stroke-width="1.5"/>
-      <path d="M17 91H96M17 91V22" stroke="#668b9d" stroke-width="1.5"/>
-      <path d="M19 77L37 64L52 71L72 42L95 30" fill="none" stroke="#5bd8ca" stroke-width="3"/>
-      <path d="M19 99V105M38 99V105M57 99V105M76 99V105M95 99V105" stroke="#54798e"/>
-      <g fill="#75b7ec">
-        <circle cx="37" cy="64" r="3.5"/><circle cx="52" cy="71" r="3.5"/><circle cx="72" cy="42" r="3.5"/><circle cx="95" cy="30" r="3.5"/>
-      </g>
-      <path d="M24 113H90" stroke="#54798e" stroke-width="1.5"/>
-    </g>
-    <g fill="#d9e8ef" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-      <text x="1329" y="368" font-size="13" font-weight="700" letter-spacing="1.5">APPLIED AI / ML</text>
-      <text x="1329" y="389" font-size="13" letter-spacing="1.5">&amp; DATA SCIENCE</text>
-    </g>
-
-    <!-- Instrument gauge -->
-    <g transform="translate(1438 145)">
-      <circle cx="63" cy="67" r="51" fill="#0b2232" stroke="#78b6c8" stroke-width="2"/>
-      <path d="M27 92A43 43 0 1 1 99 92" fill="none" stroke="#55d5c4" stroke-width="5" stroke-linecap="round"/>
-      <path d="M63 67L88 38" stroke="#f0b17f" stroke-width="4" stroke-linecap="round"/>
-      <circle cx="63" cy="67" r="6" fill="#f0b17f"/>
-      <path d="M63 22V31M19 67H28M98 67H107" stroke="#d3e4eb" stroke-width="2"/>
-      <text x="63" y="116" fill="#91afbf" text-anchor="middle" font-family="monospace" font-size="11">SIGNAL / CONTROL</text>
-    </g>
-    <g fill="#d9e8ef" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-      <text x="1500" y="368" font-size="13" font-weight="700" letter-spacing="1.5">INSTRUMENTATION</text>
-      <text x="1500" y="389" font-size="13" letter-spacing="1.5">&amp; CONTROL</text>
-    </g>
-  </g>
-
-  <!-- Footer rail -->
-  <path d="M0 444H1600V560H0Z" fill="#040b13" fill-opacity=".96"/>
-  <path d="M0 444H1600" stroke="url(#teal)" stroke-opacity=".55" stroke-width="2"/>
-  <text x="58" y="507" fill="#9eb8c8" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.2">EMBEDDED SYSTEMS</text>
-  <text x="258" y="507" fill="#52788d" font-family="Arial, Helvetica, sans-serif" font-size="15">/</text>
-  <text x="288" y="507" fill="#9eb8c8" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.2">AUTOMATION</text>
-  <text x="453" y="507" fill="#52788d" font-family="Arial, Helvetica, sans-serif" font-size="15">/</text>
-  <text x="484" y="507" fill="#9eb8c8" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.2">ROBOTICS</text>
-  <text x="620" y="507" fill="#52788d" font-family="Arial, Helvetica, sans-serif" font-size="15">/</text>
-  <text x="651" y="507" fill="#9eb8c8" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.2">APPLIED AI / ML</text>
-  <text x="835" y="507" fill="#52788d" font-family="Arial, Helvetica, sans-serif" font-size="15">/</text>
-  <text x="866" y="507" fill="#9eb8c8" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.2">SOFTWARE DEVELOPMENT</text>
-  <path d="M1115 486H1150" stroke="url(#teal)" stroke-width="2"/>
-  <text x="1180" y="507" fill="#e7eff4" font-family="Georgia, serif" font-size="20" font-style="italic">Build. Improve. Repeat.</text>
-  <text x="58" y="540" fill="#56798e" font-family="monospace" font-size="10" letter-spacing="2">NAFIS DEVTALE · ENGINEERING PORTFOLIO</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="390" viewBox="0 0 1400 390" role="img" aria-labelledby="title desc">
+<title id="title">Nafis Devtale — Hardware to software, signals to systems</title>
+<desc id="desc">Original dark engineering portfolio banner with violet and cyan system schematics, a controller, actuator and data visualisation.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0b18"/><stop offset=".58" stop-color="#17132a"/><stop offset="1" stop-color="#0b1c2b"/></linearGradient>
+ <linearGradient id="violet"><stop stop-color="#bd8cff"/><stop offset="1" stop-color="#7658ce"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#68e0d0"/><stop offset="1" stop-color="#83bfff"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a99bd5" stroke-opacity=".075"/></pattern>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d2c2ff" opacity=".28"/></pattern>
+</defs>
+<rect width="1400" height="390" rx="22" fill="url(#bg)"/><rect width="1400" height="390" rx="22" fill="url(#grid)"/>
+<path d="M0 315L178 230L290 274L418 174L554 259L680 178L813 245L936 149L1084 250L1204 176L1400 251V390H0Z" fill="#231c3d" opacity=".55"/>
+<path d="M0 350L172 282L301 328L443 245L576 320L721 237L871 310L1020 223L1171 307L1300 245L1400 278V390H0Z" fill="#111a2b" opacity=".88"/>
+<path d="M0 331H125L151 305H252L281 276H356M1400 85H1310L1284 111H1190L1165 136H1098" fill="none" stroke="#71daca" stroke-opacity=".35" stroke-width="2"/>
+<g fill="#71daca"><circle cx="125" cy="331" r="4"/><circle cx="356" cy="276" r="4"/><circle cx="1098" cy="136" r="4"/></g>
+<rect x="58" y="57" width="112" height="112" rx="20" fill="#19162d" stroke="#a98bea" stroke-opacity=".65"/>
+<path d="M82 143V83L144 145V83" fill="none" stroke="url(#cyan)" stroke-width="6" stroke-linecap="square"/><path d="M147 83H157V145H147" fill="none" stroke="#efeaff" stroke-width="3"/>
+<text x="204" y="80" fill="#8ee5d7" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">INSTRUMENTATION &amp; CONTROL ENGINEERING</text>
+<text x="200" y="143" fill="#f7f4ff" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.6">NAFIS DEVTale</text>
+<text x="204" y="180" fill="#d6c9f5" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="3">ENGINEER · BUILDER · SYSTEMS THINKER</text>
+<rect x="204" y="207" width="105" height="4" rx="2" fill="url(#cyan)"/>
+<text x="204" y="248" fill="#f0edf9" font-family="Arial,Helvetica,sans-serif" font-size="20">Hardware to software. Signals to systems.</text>
+<text x="204" y="278" fill="#aeb4cc" font-family="Arial,Helvetica,sans-serif" font-size="15">I enjoy figuring out how things work — then making them work better.</text>
+<text x="204" y="327" fill="#7889a5" font-family="monospace" font-size="11" letter-spacing="2">PUNE, INDIA / B.TECH · 2025–2028</text>
+<rect x="925" y="44" width="423" height="292" rx="18" fill="#0b1423" fill-opacity=".82" stroke="#9078c5" stroke-opacity=".6"/><rect x="942" y="61" width="389" height="258" rx="12" fill="url(#dots)" opacity=".45"/>
+<text x="967" y="91" fill="#8fe1d5" font-family="monospace" font-size="10" letter-spacing="2.5">CONNECTED SYSTEMS / OVERVIEW</text>
+<g fill="none" stroke-width="2.5"><path d="M982 164H1071L1105 130H1190L1223 164H1292" stroke="#74d6ca" stroke-opacity=".8"/><path d="M982 222H1066L1098 254H1200L1230 222H1292" stroke="#ad8bff" stroke-opacity=".8"/><path d="M1104 130V254M1222 164V222" stroke="#b8a2ed" stroke-opacity=".55" stroke-dasharray="5 6"/></g>
+<g><circle cx="982" cy="164" r="21" fill="#173b45" stroke="#75e0d0" stroke-width="2"/><path d="M972 164h20M982 154v20" stroke="#a1f5e9" stroke-width="2"/><circle cx="982" cy="222" r="21" fill="#2b2047" stroke="#b18bff" stroke-width="2"/><path d="M973 222q9-16 18 0q-9 16-18 0" fill="none" stroke="#d3baff" stroke-width="2"/></g>
+<g transform="translate(1080 106)"><rect width="48" height="48" rx="8" fill="#201b3e" stroke="#b69afc" stroke-width="2"/><rect x="12" y="12" width="24" height="24" rx="3" fill="#0a1926" stroke="#72dacd"/><path d="M9-7v7M24-7v7M39-7v7M9 48v7M24 48v7M39 48v7M-7 9h7M-7 24h7M-7 39h7M48 9h7M48 24h7M48 39h7" stroke="#b69afc" stroke-width="2"/></g>
+<g transform="translate(1182 100)"><rect width="106" height="69" rx="8" fill="#101d32" stroke="#50738a"/><path d="M13 52H94M13 14V52" stroke="#4f6d84"/><path d="M15 43L34 33L49 39L65 21L91 13" fill="none" stroke="#73ddce" stroke-width="2.5"/><g fill="#b6a0ff"><circle cx="34" cy="33" r="3"/><circle cx="65" cy="21" r="3"/><circle cx="91" cy="13" r="3"/></g></g>
+<g transform="translate(1172 218)" fill="none" stroke="#8ab8d5" stroke-width="6" stroke-linecap="round"><path d="M12 58L29 31L58 23L76 3"/><circle cx="29" cy="31" r="8" fill="#162a3c"/><circle cx="58" cy="23" r="7" fill="#162a3c"/><path d="M76 3l12-7M76 3l10 11" stroke="#72ddce" stroke-width="3"/></g>
+<g fill="#c3b7e6" font-family="monospace" font-size="9" letter-spacing="1.2"><text x="963" y="294">SENSE</text><text x="1080" y="294">CONTROL</text><text x="1191" y="294">ANALYSE</text></g>
+<path d="M0 360H1400" stroke="url(#cyan)" stroke-opacity=".5"/>
+<text x="58" y="379" fill="#8ea5bb" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="2.2">EMBEDDED SYSTEMS / AUTOMATION / ROBOTICS / APPLIED AI &amp; DATA / SOFTWARE</text>
+<text x="1340" y="379" text-anchor="end" fill="#c2a9f4" font-family="Georgia,serif" font-size="13" font-style="italic">Build. Test. Learn. Repeat.</text>
 </svg>
