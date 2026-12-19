@@ -1,166 +1,163 @@
-<!--
-  Nafis Balu Devtale | GitHub Profile README
-  Keep this file factual and update it as projects and competition seasons progress.
--->
+<!-- Profile README written specifically for Nafis Devtale. Keep claims aligned with current project records. -->
 
 <p align="center">
-  <img src="assets/engineering-header.svg" alt="Nafis Devtale — Engineering physical systems and building intelligent software" width="100%" />
-</p>
-
-<p align="center">
-  <strong>Instrumentation & Control Engineering · Embedded Systems · Automation · Applied AI/ML</strong>
+  <img src="assets/engineering-header.svg" alt="Nafis Devtale — Instrumentation, control and engineering" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nafisdevtale07/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Nafis%20Devtale-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
   <a href="mailto:nafisdevtale7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-BB4B3E?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Engineering%20Systems-153448?style=flat-square" alt="Engineering systems" />
-  <img src="https://img.shields.io/badge/Approach-Build%20%7C%20Integrate%20%7C%20Validate-167D7F?style=flat-square" alt="Build integrate validate" />
+  <a href="https://github.com/nafisdevtale">
+    <img src="https://img.shields.io/badge/GitHub-Projects-222222?style=flat-square&logo=github&logoColor=white" alt="GitHub projects" />
+  </a>
 </p>
 
----
+# Hi, I'm Nafis.
 
-## Profile
+I'm studying **Instrumentation & Control Engineering** at Dr. D. Y. Patil College of Engineering, Akurdi. Before starting my B.Tech, I completed a diploma in **Automation & Robotics**. That route is a big part of why I enjoy engineering: I like understanding how sensors, controllers, actuators and software fit together to make a system work.
 
-I am a **B.Tech student in Instrumentation & Control Engineering at Dr. D. Y. Patil College of Engineering, Akurdi (2025–2028)**, with a Diploma in **Automation & Robotics**. My work sits at the intersection of physical engineering and intelligent software: sensing, embedded control, automation, robotics, data acquisition, machine learning and application development.
+My work moves between embedded hardware and software. Some days that means looking at motor control, wiring and sensor inputs; other days it means working with Python, data, machine-learning models or a web application. I don't see those as separate interests — they're different parts of the same problem-solving process.
 
-I enjoy taking a problem from a system-level idea to an integrated, testable implementation — understanding the signals, selecting the right hardware and software, connecting the subsystems, validating behaviour and documenting the result.
-
-### Leadership & engineering responsibilities
-
-- **Technical Secretary** — Department of Instrumentation & Control Engineering, D. Y. Patil College of Engineering, Akurdi · *August 2026–Present*
-- **Electronics Team Lead** — **Team Interceptor**, the college's SAEINDIA TIFAN representative team · *February 2025–Present*
-  - **2025–26:** Electronics subsystem leadership for the Automated Multi-Vegetable Transplanter, which qualified for the **8th Edition SAEINDIA TIFAN 2026 Finals**.
-  - **2026–27:** Continuing as Electronics Team Lead for the **Four-Row Autonomous Multirow Weeder**.
-- **Founder & Team Lead** — **THE DISRUPTORS**, a four-member innovation team · *June 2026–Present*
+I'm still learning, building and testing. This page is a snapshot of the projects, teams and work that have shaped that process so far.
 
 ---
 
-## Selected engineering work
+## What I'm working on
 
-The projects below represent four areas I actively work across: industrial intelligence, agricultural robotics, academic analytics and precision agriculture.
+**Team Interceptor · SAEINDIA TIFAN**
+
+I'm the Electronics Team Lead at Team Interceptor, the team representing my college in SAEINDIA TIFAN. I've continued in this role across two competition cycles:
+
+- **2025–26 — Automated Multi-Vegetable Transplanter:** I led the electronics subsystem within the multidisciplinary team. The project qualified for the **8th Edition SAEINDIA TIFAN 2026 Finals**.
+- **2026–27 — Four-Row Autonomous Multirow Weeder:** I'm continuing as Electronics Team Lead for the next project. My current focus is the electronics side of the system and its integration with the wider machine. I keep detailed implementation information out of this public profile while the work is ongoing.
+
+**Department of Instrumentation & Control**
+
+I serve as the department's **Technical Secretary** at D. Y. Patil College of Engineering, Akurdi.
+
+**THE DISRUPTORS**
+
+I also lead **THE DISRUPTORS**, a four-member team. We take part in innovation and design-thinking challenges. Our recognitions include the SEGUE 3.0 Global Design Thinking Challenge and Tech Horizon 2.0 National Level Hackathon.
+
+---
+
+## Projects I've worked on
+
+These four projects represent the areas I keep coming back to: industrial data, agricultural machines, academic analytics and connected sensing.
 
 ### 01 · MECHVISTA — Machine Health Intelligence Platform
 
-An educational predictive-maintenance and condition-monitoring application built around the **UCI AI4I 2020 benchmark dataset**.
+I built MECHVISTA as an educational project to explore how machine-learning models and condition-monitoring data can support predictive-maintenance workflows.
 
-- Implemented reproducible machine-learning pipelines using **Logistic Regression** and **Random Forest**.
-- Built preprocessing and evaluation workflows with attention to class imbalance and data leakage.
-- Included statistical analysis, model comparison and simulated sensor telemetry.
-- Developed a decoupled application with a **FastAPI** prediction backend and **Next.js / TypeScript** frontend.
+- Used the **UCI AI4I 2020 Predictive Maintenance** benchmark dataset.
+- Built and evaluated Logistic Regression and Random Forest pipelines.
+- Worked on preprocessing, class-imbalance handling, statistical analysis and model evaluation.
+- Put the models behind a **FastAPI** backend and built a **Next.js / TypeScript** interface.
+- Added simulated sensor telemetry so the application can demonstrate a monitoring workflow.
 
-**Stack:** Python · scikit-learn · FastAPI · Next.js · TypeScript · Pandas · SciPy
+**Tools:** Python · scikit-learn · FastAPI · Next.js · TypeScript · Pandas · SciPy
 
-[Explore the MECHVISTA repository](https://github.com/nafisdevtale/predictive-maintenance-intelligence)
+[View the MECHVISTA repository](https://github.com/nafisdevtale/predictive-maintenance-intelligence)
 
-<sub>Scope note: this is an academic/educational demonstration using a benchmark dataset and simulated telemetry, not a validated safety-critical industrial diagnostic system.</sub>
+*This is an academic demonstration built on a benchmark dataset and simulated telemetry. It is not a validated system for safety-critical or operational machine decisions.*
 
 ### 02 · Automated Multi-Vegetable Transplanter — SAEINDIA TIFAN 2026
 
-An electrically powered agricultural machine developed by **Team Interceptor** for automated seedling transplantation.
+This was my main hardware project with Team Interceptor during the 2025–26 TIFAN cycle. The machine was developed to automate vegetable seedling transplantation through an electrically powered pick-and-place mechanism.
 
-- Served as **Electronics Team Lead** within a multidisciplinary engineering team.
-- Worked on embedded control, actuator coordination, sensor integration and electrical-system integration.
-- Contributed to subsystem testing, troubleshooting, validation and technical documentation.
-- The project qualified for the **8th Edition SAEINDIA TIFAN 2026 Finals**.
+As Electronics Team Lead, I worked on the embedded-control and electronics subsystem: controller programming, motor-driver integration, sensor interfacing, power-system integration, testing and technical documentation.
 
-**System elements documented in the project:** Arduino Mega · NEMA 17 stepper motors · TB6600 drivers · limit-switch sensing · battery power · solar-assisted charging.
+The documented system used an **Arduino Mega**, stepper-motor actuation, limit-switch sensing, a battery power system and solar-assisted charging.
 
-**Stack:** Embedded C/C++ · Arduino · Motor Control · Electronics · Sensor Integration · Power Electronics
+**Tools:** Arduino · Embedded C/C++ · Stepper-Motor Control · Electronics · Sensor Integration · Power Electronics
 
-[Explore the TIFAN 2026 project repository](https://github.com/nafisdevtale/SAEINDIA-TIFAN-PROJECT)
+**Outcome:** Qualified for the **8th Edition SAEINDIA TIFAN 2026 Finals**.
+
+[View the TIFAN 2026 project repository](https://github.com/nafisdevtale/SAEINDIA-TIFAN-PROJECT)
 
 ### 03 · AttainX — Smart CO-PO Attainment Analytics Platform
 
-A web-based **Outcome-Based Education (OBE)** analytics tool designed to simplify academic attainment calculations and reporting.
+AttainX addresses a repetitive academic task: calculating and presenting outcome attainment for engineering courses. I developed it as a web-based tool for **Outcome-Based Education (OBE)** workflows.
 
-- Automates direct and indirect **Course Outcome (CO)** attainment calculations.
-- Maps and aggregates results across **Program Outcomes (POs)** and **Program Specific Outcomes (PSOs)**.
-- Processes structured assessment and survey data through CSV workflows.
-- Generates interactive, print-ready academic dashboards and calculation summaries.
+- Processes course assessment and survey data through structured CSV inputs.
+- Calculates direct and indirect Course Outcome (CO) attainment.
+- Maps and aggregates results into Program Outcomes (POs) and Program Specific Outcomes (PSOs).
+- Produces dashboards and print-ready summaries to make the calculations easier to review.
 
-**Stack:** Python · Flask · Pandas · NumPy · HTML · CSS · JavaScript
+**Tools:** Python · Flask · Pandas · NumPy · HTML · CSS · JavaScript
 
-[Explore the AttainX repository](https://github.com/nafisdevtale/AttainX)
+[View the AttainX repository](https://github.com/nafisdevtale/AttainX)
 
 ### 04 · Data-Driven Sustainable Fertilizer Optimization System Using IoT
 
-An IoT-based precision-agriculture project connecting field sensing with data-supported fertilizer decisions.
+This project brought together my interests in embedded systems and agriculture. The idea was to collect soil and nutrient-related readings and use them to support more informed fertilizer decisions.
 
-- Integrated **NPK, pH, temperature and soil-moisture** sensing.
-- Used Arduino and ESP8266-based data acquisition.
+- Integrated NPK, pH, temperature and soil-moisture sensing.
+- Used Arduino and ESP8266 for field-data acquisition.
 - Configured AWS IoT Cloud for data transmission, storage and remote monitoring.
-- Developed a decision-support pipeline to translate sensor readings into fertilizer recommendations.
+- Developed a decision-support workflow to turn sensor readings into fertilizer recommendations.
 
-**Stack:** Arduino · ESP8266 · NPK / pH / Temperature / Moisture Sensors · AWS IoT · Data Acquisition
+**Tools:** Arduino · ESP8266 · NPK / pH / Temperature / Moisture Sensors · AWS IoT · Data Acquisition
 
-**Research connection:** Co-authored the paper *“Data Driven Sustainable Fertilizer Optimization Software for Enhanced Agriculture Yield”*, published in IRJMETS in April 2025.
+The work also led to a research paper that I co-authored:
+
+**“Data Driven Sustainable Fertilizer Optimization Software for Enhanced Agriculture Yield”** — published in IRJMETS, Volume 07, Issue 04, April 2025.
 
 [Read the published paper](https://doi.org/10.56726/IRJMETS73703)
 
 ---
 
-## Recognition & research
+## Recognition
 
-| Achievement | Recognition |
-|---|---|
-| **SEGUE 3.0 — Global Design Thinking Challenge** | **Second Prize** with THE DISRUPTORS; certificates also record the **Front Runners** category and **Milestone Award** |
-| **Tech Horizon 2.0 — National Level Hackathon** | **Domain Excellence Award** |
-| **SAEINDIA TIFAN 2026** | Qualified for the **8th Edition Finals** with Team Interceptor |
-| **Out of Bounds — Game Development Hackathon** | **9th Position**, Team Xspark · 29 November 2026 |
-| **IRJMETS research publication** | Co-author · April 2025 · [DOI: 10.56726/IRJMETS73703](https://doi.org/10.56726/IRJMETS73703) |
+A few milestones from competitions, research and team projects:
 
-<details>
-  <summary><strong>Selected additional innovation participation</strong></summary>
+| Event | Recognition | Team / context |
+|---|---|---|
+| **SEGUE 3.0 – Global Design Thinking Challenge** | Second Prize; Front Runners category and Milestone Award certificates | THE DISRUPTORS |
+| **Tech Horizon 2.0 – National Level Hackathon** | Domain Excellence Award | THE DISRUPTORS |
+| **SAEINDIA TIFAN 2026** | Qualified for the 8th Edition Finals | Team Interceptor |
+| **Out of Bounds – Game Development Hackathon** | 9th Position · 29 November 2026 | Team Xspark |
+| **IRJMETS** | Co-authored research paper published · April 2025 | Sustainable fertilizer optimization |
 
-  - Adobe University Hackathon 2026 — participation.
-  - Bharatiya Antariksh Hackathon 2026 — successful idea submission.
-  - Project Viksit Bharat 2026 — Stage 1, Ideation & Solution Design.
-  - Smart India Hackathon 2026 — DYP internal hackathon participant.
-  - India Runs on Voice Grand Finale — participant, Scaler × Flow · 13 December 2026.
-  - DIPEX 2025 — Idea Presentation Round.
-  - Technocrat 2K25 — National Level Project Competition participation.
-
-  These are listed as participation records, not as prizes or rankings.
-</details>
+I have also taken part in events including Adobe University Hackathon, Bharatiya Antariksh Hackathon, Project Viksit Bharat, the DYP internal Smart India Hackathon and India Runs on Voice. I list these as participation experiences, rather than awards.
 
 ---
 
 ## Technical toolkit
 
-I use these tools across coursework, prototypes, competition work and independent projects.
+These are tools and subjects I've used across coursework, projects, training and competition work. My depth varies by area, and I'm continuing to build it through practical work.
 
-| Engineering area | Tools & capabilities |
+| Area | Tools and topics |
 |---|---|
 | **Programming** | C · C++ · Python · Embedded C/C++ · PLC Ladder Logic |
-| **Embedded & hardware** | Arduino · ESP32 · ESP8266 · Raspberry Pi · PLCs · Microcontrollers |
+| **Embedded hardware** | Arduino · ESP32 · ESP8266 · Raspberry Pi · Microcontrollers · PLCs |
 | **Instrumentation & control** | Sensor interfacing · Data acquisition · Control systems · Circuit design · Real-time monitoring |
 | **Automation & robotics** | Industrial automation · Motor control · Robotics · Hardware integration |
-| **Machine learning & data** | scikit-learn · Pandas · NumPy · SciPy · Model evaluation · Data analysis |
-| **Application development** | FastAPI · Flask · Next.js · React · TypeScript |
-| **Engineering tools** | Arduino IDE · VS Code · Git · GitHub · AutoCAD · Power BI |
+| **Data & machine learning** | scikit-learn · Pandas · NumPy · SciPy · Data analysis · Model evaluation |
+| **Application development** | FastAPI · Flask · React · Next.js · TypeScript |
+| **Engineering and development tools** | Arduino IDE · VS Code · Git · GitHub · AutoCAD · Power BI |
 
 ---
 
 ## Education
 
 **B.Tech — Instrumentation & Control Engineering**  
-Dr. D. Y. Patil College of Engineering, Akurdi, Pune · **2025–2028**
+Dr. D. Y. Patil College of Engineering, Akurdi · 2025–2028
 
 **Diploma — Automation & Robotics**  
-Sharad Institute of Technology Polytechnic, Yadrav · **2022–2025** · **81.15%**
+Sharad Institute of Technology Polytechnic, Yadrav · 2022–2025 · **81.15%**
 
 ---
 
-## Selected credentials
+## Courses and credentials
 
 - **Next.js Full Stack Certification** — 100% score · Team CachedInfo.
-- **NPTEL — Python for Data Science** — Elite · 62% · IIT Madras.
-- **NPTEL — Enhancing Soft Skills and Personality** — Elite · 76% · IIT Kanpur.
+- **NPTEL: Python for Data Science** — Elite · 62% · IIT Madras.
+- **NPTEL: Enhancing Soft Skills and Personality** — Elite · 76% · IIT Kanpur.
 - **EF SET English Certificate** — C2 Proficient · 75/100.
 - **IoT & Embedded Systems Industrial Training** — 45 days · Qualitas Techno Solutions.
 - **Decision Support System Workshop** — 3 days · D. Y. Patil College of Engineering.
@@ -168,26 +165,21 @@ Sharad Institute of Technology Polytechnic, Yadrav · **2022–2025** · **81.15
 
 ---
 
-## A little about how I work
+## Outside the code and circuits
 
-**Understand the problem → design the system → integrate hardware and software → test and validate → document what works.**
+I enjoy working with people from different engineering backgrounds, figuring out how a system behaves beyond its individual components, and documenting what worked — and what didn't. I have also volunteered as a Technical Volunteer & Coordinator, helping a five-member team build a Robo Race track at Sharad Institute of Technology Polytechnic.
 
-I value practical engineering, clear technical documentation, responsible claims about implementation status and collaboration across disciplines.
-
-### Languages
-
-English · Hindi · Marathi
+I speak **English, Hindi and Marathi**.
 
 ---
 
-## Connect
+## Say hello
 
-I am interested in engineering collaboration and practical problem-solving across **embedded systems, instrumentation, industrial automation, robotics, IoT and applied AI/ML**.
+I'm happy to connect with people working on embedded systems, instrumentation, industrial automation, robotics, IoT and applied AI/ML — especially those who enjoy turning an idea into something that can be tested.
+
+- **LinkedIn:** [linkedin.com/in/nafisdevtale07](https://www.linkedin.com/in/nafisdevtale07/)
+- **Email:** [nafisdevtale7@gmail.com](mailto:nafisdevtale7@gmail.com)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nafisdevtale07/"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:nafisdevtale7@gmail.com"><strong>Email</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nafisdevtale"><strong>GitHub</strong></a>
+  <sub>Thanks for stopping by. I'm still building — this page will change as the work does.</sub>
 </p>
