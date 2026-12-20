@@ -315,9 +315,9 @@ The project cards give the overview. These expandable case files go further into
 </table>
 
 <details>
-  <summary><strong>Competition spotlight — HackCache '26 / SAHELI</strong> · 4th place with Team Xspark</summary>
+  <summary><strong>Competition spotlight — HackCache '26 / CYCLO (formerly SAHELI)</strong> · 4th place with Team Xspark</summary>
 
-  **SAHELI — Your Private Menstrual Health &amp; Wellness Companion** placed **4th in the HackCache '26 final results**. The result is visible in the team's judging dashboard and the event's final leaderboard.
+  **CYCLO** (originally presented as **SAHELI — Your Private Menstrual Health &amp; Wellness Companion**) placed **4th in the HackCache '26 final results**. The result is visible in the team's judging dashboard and the event's final leaderboard.
 
   I keep SAHELI as an additional competition build rather than one of the four core engineering projects highlighted above.
 
