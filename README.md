@@ -105,7 +105,7 @@ Four projects. Four different engineering problems. Select a project card to jum
       <p><strong>Machine Health Intelligence Platform</strong></p>
       <p>Predictive-maintenance experiments using the UCI AI4I 2020 benchmark dataset, machine-learning pipelines and a web-based condition-monitoring interface.</p>
       <p><sub>Python · scikit-learn · FastAPI · Next.js · TypeScript</sub></p>
-      <p><a href="https://github.com/nafisdevtale/predictive-maintenance-intelligence"><strong>OPEN REPOSITORY ↗</strong></a> &nbsp;·&nbsp; <a href="#mechvista">CASE FILE ↓</a></p>
+      <p><a href="https://github.com/nafisdevtale/MECHVISTA"><strong>OPEN REPOSITORY ↗</strong></a> &nbsp;·&nbsp; <a href="#mechvista">CASE FILE ↓</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="#tifan"><img src="assets/project-tifan.svg" alt="SAEINDIA TIFAN — automated transplanter" width="100%" /></a>
@@ -113,7 +113,7 @@ Four projects. Four different engineering problems. Select a project card to jum
       <p><strong>Automated Multi-Vegetable Transplanter</strong></p>
       <p>Electronics subsystem leadership for an electrically powered agricultural machine built by Team Interceptor. Qualified for the 8th Edition TIFAN 2026 Finals.</p>
       <p><sub>Arduino Mega · Embedded C/C++ · Motor Control · Sensors · Power</sub></p>
-      <p><a href="https://github.com/nafisdevtale/SAEINDIA-TIFAN-PROJECT"><strong>OPEN PROJECT FILE ↗</strong></a> &nbsp;·&nbsp; <a href="#tifan">CASE FILE ↓</a></p>
+      <p><a href="https://github.com/nafisdevtale/SAEINDIA-TIFAN-2025-26"><strong>OPEN PROJECT FILE ↗</strong></a> &nbsp;·&nbsp; <a href="#tifan">CASE FILE ↓</a></p>
     </td>
   </tr>
   <tr>
@@ -177,7 +177,7 @@ The project cards give the overview. These expandable case files go further into
 
   > **Scope note:** MECHVISTA is an academic demonstration using a public benchmark dataset and simulated telemetry. It is not validated for operational machinery, safety-critical diagnostics or automatic shutdown decisions.
 
-  <p><a href="https://github.com/nafisdevtale/predictive-maintenance-intelligence"><strong>EXPLORE THE FULL REPOSITORY ↗</strong></a></p>
+  <p><a href="https://github.com/nafisdevtale/MECHVISTA"><strong>EXPLORE THE FULL REPOSITORY ↗</strong></a></p>
 </details>
 
 <a id="tifan"></a>
@@ -216,7 +216,7 @@ The project cards give the overview. These expandable case files go further into
 
   This case file documents the **2025–26 transplanter**. The 2026–27 Four-Row Autonomous Multirow Weeder is a separate project.
 
-  <p><a href="https://github.com/nafisdevtale/SAEINDIA-TIFAN-PROJECT"><strong>EXPLORE THE PROJECT DOCUMENTATION &amp; GALLERY ↗</strong></a></p>
+  <p><a href="https://github.com/nafisdevtale/SAEINDIA-TIFAN-2025-26"><strong>EXPLORE THE PROJECT DOCUMENTATION &amp; GALLERY ↗</strong></a></p>
 </details>
 
 <a id="attainx"></a>
@@ -309,7 +309,7 @@ The project cards give the overview. These expandable case files go further into
     <td width="50%" valign="top">
       <h3>Out of Bounds</h3>
       <p><strong>9th Position</strong></p>
-      <p>Game Development Hackathon · Team Xspark · 29 November 2026</p>
+      <p><strong>AXON: THE LAST ITERATION</strong> · Game Development Hackathon · Team Xspark · 29 November 2026</p>
     </td>
   </tr>
 </table>
